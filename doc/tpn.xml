@@ -76,7 +76,7 @@ gap> ]]></Example>
   <Func Name="Seqstacks" Arg="n[,m[,o[,p[,...]]]]"/>
   <Returns>A list that represents the directed edges of a token passing network.</Returns>
   <Description>
-    The token passing network build by <C>Seqstacks</C> contains a series of stacks (as many as you have integers in the 
+    The token passing network built by <C>Seqstacks</C> contains a series of stacks (as many as you have integers in the 
     arguments list) each of different length (each integer in the argument list).
 <Example><![CDATA[  
 gap> Seqstacks(2,2);

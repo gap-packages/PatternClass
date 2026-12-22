@@ -25,7 +25,7 @@ Several specific kinds of transducers are used in this process.
     <M>f: Q \times (S \cup \{e\}) \rightarrow Q \times (G \cup \{e\})</M>, where <M>e</M> is the empty word. <P/>
     In this function the transducer is stored by defining how many states there are, which one (by index) is the start
     or initial state, the transitions are of the form <C>[inputletter,outputletter,fromstate,tostate]</C> and
-    a list of accept states. The input and output alphabet are determined by the input and output letters on
+    a list of accept states. The input and output alphabets are determined by the input and output letters on
     the transitions.
 <Example><![CDATA[
 gap> trans:=Transducer(3,1,[[1,2,1,2],[1,2,2,2],[2,2,1,3],[2,2,2,3],
@@ -235,7 +235,7 @@ gap> ]]></Example>
     returns the automaton that accepts the rank encoded permutations of the class.
     In the formula, <M>B_{k}</M> is the automaton that accepts all permutations of any length with
     highest rank <M>k</M>, <M>B(L)</M> is the automaton that represents the basis and <M>I</M> is
-    the involement transducer.
+    the involvement transducer.
 <Example><![CDATA[
 gap> xa:=Automaton("det",9,4,[[2,2,1,3,4,2,2,2,2],[2,2,2,2,2,4,1,2,8],
 > [2,2,2,2,2,2,1,2,2],[2,2,2,9,2,2,5,6,2]],[7],[1,5]); 
@@ -482,7 +482,7 @@ gap> ]]></Example>
   <Returns>A matrix containing the number of transitions between states of the automaton <C>aut</C>.</Returns>
   <Description>
     In the matrix computed by <C>AutStateTransitionMatrix</C> the rows are indexed by the state the transitions
-    are originating from, the columnns are indexed by the states the transitions are ending at. Each entry 
+    are originating from, the columns are indexed by the states the transitions are ending at. Each entry 
     <M>a_{i,j}</M> of the matrix represents the number of transitions from the state <M>i</M> to the state <M>j</M>.
 <Example><![CDATA[
 gap> AutStateTransitionMatrix(ba);

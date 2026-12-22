@@ -8,13 +8,13 @@ Introduction
 ------------
 
 The 'PatternClass' package allows you to explore the permutation
-pattern classes build by token passing networks.
+pattern classes built by token passing networks.
 Amongst other things, 'PatternClass' can compute the basis of a
 permutation pattern class et vice versa, rank encode and decode permutations,
-create automata from token passing networks and checking if the
+create automata from token passing networks and check if the
 deterministic automaton is a possible representative of a
 token passing network.
-More details on what functions "PatternClass' contains, consult
+For more details on what functions "PatternClass' contains, consult
 the manual in the doc folder.
 
 If there are any problems with the package please do not hesitate to contact us.

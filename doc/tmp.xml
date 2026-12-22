@@ -5,7 +5,7 @@ specific ongoing research questions.
 
 <Section><Heading> Permutation Inclusion Set </Heading>
 
-This section is dedicated to the search of the set of permutations which lay in between two permutations. Formally that is <M> I_{\pi,\rho} = \{\rho : \pi \leq \rho \sigma\} </M>.
+This section is dedicated to the search of the set of permutations which lie in between two permutations. Formally that is <M> I_{\pi,\rho} = \{\rho : \pi \leq \rho \sigma\} </M>.
 <ManSection>
   <Func Name="InbetweenPermAutomaton" Arg="perm1, perm2"/>
   <Returns>An automaton which accepts the encoded permutations between <C>perm1</C> and <C>perm2</C> where, <C>perm2</C> is the subpermutation.</Returns>
@@ -31,7 +31,7 @@ This section is dedicated to the search of the set of permutations which lay in 
   <Func Name="InbetweenPermSet" Arg="perm1, perm2"/>
   <Returns>A list which contains the permutations between <C>perm1</C> and <C>perm2</C> where, <C>perm2</C> is the subpermutation.</Returns>
   <Description>
-    Using <C>InbetweenPermAutomaton</C> we create the set of all permutations laying between the input permutations.
+    Using <C>InbetweenPermAutomaton</C> we create the set of all permutations lying between the input permutations.
 <!-- EXAMPLE !!!!!!!! -->
 <Example><![CDATA[
 gap> InbetweenPermSet([3,2,1,4,6,5],[1,2]);
