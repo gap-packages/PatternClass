@@ -1,7 +1,7 @@
 <Chapter><Heading>From Networks to Automata</Heading>
 
 It is known that the language of all encoded permutations of a 
-TPN is rational, and thus is it indeed possible to turn a TPN into
+TPN is rational, and thus it is indeed possible to turn a TPN into
 an automaton. The idea is to inspect all dispositions of tokens
 within the TPN and find equivalence classes of these dispositions, 
 for more details consult <Cite Key="PermGenTPGraph" />.
@@ -12,8 +12,8 @@ within the TPN, is also considered in this chapter. <P/>
 The algorithms featured in this chapter do not return the minimal automata
 representing the input TPN as they are exactly visualising the equivalence classes
 of the dispositions of the tokens in the TPN. The automaton can be minimalised
-by choice, as it simplifies future computations involving the automaton also 
-is makes the automata more legible.
+by choice, as it simplifies future computations involving the automaton and also 
+makes the automata more legible.
 
 <Section><Heading>Functions</Heading>
 
@@ -22,7 +22,7 @@ is makes the automata more legible.
   <Returns>An automaton representing the input TPN.</Returns>
   <Description>
     <C>GraphToAut</C> turns an array represented directed graph, with a distinct input node and a distinct output node, into 
-    the corresponding automaton, that accepts the language build by the resulting rank encoded permutations of the 
+    the corresponding automaton, that accepts the language built by the resulting rank encoded permutations of the 
     directed graph.
 
 <Example><![CDATA[  

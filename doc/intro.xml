@@ -14,11 +14,11 @@ in this context is called the basis. <Cite Key="RegCloSetPerms"/> <P/>
 To enhance the computability of permutation pattern classes, each permutation can be encoded, using the
 so called rank encoding. For a permutation <M>p_{1} \ldots p_{n}</M>, it is the sequence 
 <M>e_{1}\ldots e_{n}</M> where <M>e_{i}</M> is the rank of <M>p_{i}</M> among <M>\{p_{i},p_{i+1},\ldots,p_{n}\}</M>.
-It can be shown that the sets of encoded permutations of the class and the basis, both are a rational languages.
+It can be shown that the sets of encoded permutations of the class and the basis, both are rational languages.
 Rational languages can be represented by automata. <Cite Key="RegCloSetPerms"/> <P/>
 There is another approach to get from TPNs to their corresponding automata. Namely building equivalence classes from
 TPNs using the different dispositions of tokens within them. These equivalence classes of dispositions 
-and the rank encoding of the permutations allow to build the same rational language as from the process above.
+and the rank encoding of the permutations allow one to build the same rational language as from the process above.
 <Cite Key="PermGenTPGraph" />
 
 

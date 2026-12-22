@@ -85,7 +85,7 @@ This file describes changes in the PatternClass package.
 ## 1.12
 
 - The following functions have been added:
-   * IsInterval - Checker whether the input sequence is an interval.
+   * IsInterval - Checks whether the input sequence is an interval.
    * Inflation - Returns a permutation that is represented by the
       input list of permutations.
    * Block-Decomposition - Returns the unique (for some permutations)

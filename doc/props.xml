@@ -15,7 +15,7 @@ whereas <M>\sigma(4)\sigma(5)\sigma(6)=7 1 5</M> is not.
   <Func Name="IsInterval" Arg="list"/>
   <Returns> <C>true</C>, if <C>list</C> is an interval. </Returns>
   <Description>
-    IsInterval takes in any list with unique elements, which can be ordered lexicographically and checkes 
+    IsInterval takes in any list with unique elements, which can be ordered lexicographically and checks 
     whether it is an interval.
 <!-- EXAMPLE !!!!!!!! -->
 <Example><![CDATA[
@@ -77,7 +77,7 @@ gap> ]]></Example>
 
 <ManSection>
   <Func Name="TwoPointDelete" Arg="perm"/>
-  <Returns>The exceptional permutation with two point less than <C>perm</C>.</Returns>
+  <Returns>The exceptional permutation with two points less than <C>perm</C>.</Returns>
   <Description>
     <C>TwoPointDelete</C> removes two points of the input exceptional permutation and
     returns the list of the unique resulting permutation, in its rank encoding.
@@ -94,9 +94,9 @@ gap> ]]></Example>
 
 <ManSection>
   <Func Name="PointDeletion" Arg="perm"/>
-  <Returns>A list of simple permutations with of shorter length than <C>perm</C>.</Returns>
+  <Returns>A list of simple permutations of shorter length than <C>perm</C>.</Returns>
   <Description>
-    <C>PointDeletion</C> takes any simple permutation does not matter whether exceptional 
+    <C>PointDeletion</C> takes any simple permutation no matter whether exceptional 
     or not and removes the right number of points.
     <!-- EXAMPLE !!!!!!!! -->
 <Example><![CDATA[ 
@@ -155,10 +155,10 @@ gap> ]]></Example>
 <ManSection>
   <Func Name="BlockDecomposition" Arg="perm"/>
   <Returns>A list of permutations, representing the block-decomposition of <C>perm</C>. In the list
-  the first permutation is <M>\pi</M>, as described in the definiton of block-decomposition above.</Returns>
+  the first permutation is <M>\pi</M>, as described in the definition of block-decomposition above.</Returns>
   <Description>
     <C>BlockDecomposition</C> takes a plus- and minus-indecomposable permutation and 
-    decomposes it into its maximal maximal intervals, which are preceded by the
+    decomposes it into its maximal intervals, which are preceded by the
     simple permutation that represents the positions of the intervals.
     If a plus- or minus-decomposable permutation is input, then the decomposition
     will not be the unique decomposition, by the definition of plus- or minus-
@@ -252,7 +252,7 @@ In a similar fashion the skew sum of <M>\sigma, \tau</M> is
 <Display Mode="M">\sigma \ominus \tau = \sigma_{1}+l\ \ \sigma_{2}+l\ldots\sigma_{k}+l\ \ \tau_{1}\  \tau_{2}\ldots\tau_{l}\ .</Display>
 The calculation of the direct and skew sums of permutations using the rank encoding is also straight forward and is used in the 
 functions described below. The direct sum of two permutations <M>\sigma,\tau</M> represented as their rank encoded sequences is the 
-permutation which has the rank encoding that is the concatention of the rank encoding of <M>\sigma</M> and <M>\tau</M>. 
+permutation which has the rank encoding that is the concatenation of the rank encoding of <M>\sigma</M> and <M>\tau</M>. 
 The skew sum of two permutations <M>\sigma,\tau</M> encoded by the rank encoding is the concatenation of the rank encodings of 
 <M>\sigma</M> and <M>\tau</M> where in the sequence corresponding to <M>\sigma</M> under the rank encoding each element has been 
 increased by <M>l</M>, with <M>l</M> being the length of <M>\tau</M>. 

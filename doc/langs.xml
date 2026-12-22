@@ -89,7 +89,7 @@ gap> ]]></Example>
     The <C>PlusIndecomposableAutomaton</C> automaton accepts the language of all 
     plus-indecomposable permutations of the encoded class accepted by aut, by rejecting
     every rank encoding that in the original automaton would have entered and left
-    the accept state before the last letter in the rank encodedpermutation.
+    the accept state before the last letter in the rank encoded permutation.
 <!-- EXAMPLE !!!!!!!! -->
 <Example><![CDATA[
 gap> xa:=MinimalAutomaton(GraphToAut(Parstacks(2,2),1,6));
@@ -180,7 +180,7 @@ described by the following equation,
 where 
 <M>\Sigma</M> is the alphabet <M>\{1,\ldots,k\}</M>, <M>k\in\mathbb{N}</M>, <M>k \geq 3</M>.<P/>
 <M>P_{l}</M> is the language of prefixes of rank encoded permutations, where the prefix ends with the total sum of gap sizes to be equal to <M>l</M>. <P/>
-<M>Q_{i,j}</M> is the language of prefixes of rank encoded permutations, where the prefix ends with a gap of size <M>i</M> and the sum of the sizes of gaps below equals to <M>j</M>. <P/>
+<M>Q_{i,j}</M> is the language of prefixes of rank encoded permutations, where the prefix ends with a gap of size <M>i</M> and the sum of the sizes of gaps below equals <M>j</M>. <P/>
 <M>E(\Omega_{k-i})^{+i}</M> is the language of <M>E(\Omega_{k-i})</M> <M>i \in \mathbb{N}</M>, with the alphabet shifted upwards by <M>i</M>.<P/>
 <M>E(\Omega_{k})^{(i)}</M> is the sublanguage of <M>E(\Omega_{k})</M> containing the words of length <M>\leq i</M>, <M>i \in \mathbb{N}</M>.<P/>
 <M>E(\hat{\Omega}_{k})</M> is the sublanguage of <M>E(\Omega_{k})</M> excluding the words of length <M>\leq 1</M>.<P/>
@@ -191,7 +191,7 @@ where
   <Func Name="LengthBoundAut" Arg="aut,min,i,k"/>
   <Returns>The subautomaton of <C>aut</C> that accepts words between (and including) the lengths <C>min</C> and <C>i</C>.</Returns>
   <Description>
-    We are taking the automaton <C>aut</C> and it's alphabet <C>k</C>, and find the automaton that accepts all words of <C>aut</C> of length between (and including) <C>min</C> and <C>i</C>.
+    We are taking the automaton <C>aut</C> and its alphabet <C>k</C>, and find the automaton that accepts all words of <C>aut</C> of length between (and including) <C>min</C> and <C>i</C>.
 <Example><![CDATA[
 gap> a:=BoundedClassAutomaton(4); 
 < deterministic automaton on 4 letters with 4 states >
@@ -285,7 +285,7 @@ gap>  ]]></Example>
   <Func Name="SumAut" Arg="sum,k"/>
   <Returns>The automaton accepting the language <M>P_{sum}</M>.</Returns>
   <Description>
-  	This automaton is based on the <C>GapAut</C> where the accept states are chosen by their gap sizes, namely if the total sum of gap sizes equal to <C>sum</C>.
+  	This automaton is based on the <C>GapAut</C> where the accept states are chosen by their gap sizes, namely if the total sum of gap sizes is equal to <C>sum</C>.
     
 <Example><![CDATA[
 gap> SumAut(2,3);
@@ -398,7 +398,7 @@ where <M>m \geq 2</M> <Cite Key="SimpPermsPoset"/>.
   <Func Name="IsExceptionalPerm" Arg="perm"/>
   <Returns><C>True</C> if <C>perm</C> is exceptional, <C>False</C> otherwise.</Returns>
   <Description>
-    The functions checks whether <C>perm</C> is one of the 4 types of exceptional permutations, that are described above.
+    The function checks whether <C>perm</C> is one of the 4 types of exceptional permutations, that are described above.
 <Example><![CDATA[
 gap> IsExceptionalPerm([1,2,5,3,4]);
 false
@@ -418,7 +418,7 @@ gap> ]]></Example>
   <Func Name="ExceptionalBoundedAutomaton" Arg="k"/>
   <Returns>The automaton which accepts all exceptional permutations with highest rank encoding <C>k</C>.</Returns>
   <Description>
-    The language of <C>k</C> rank encoded exceptional permutations will be finite, and so it regular.
+    The language of <C>k</C> rank encoded exceptional permutations will be finite, and so it is regular.
 <Example><![CDATA[
 gap> ExceptionalBoundedAutomaton(8); 
 < deterministic automaton on 8 letters with 41 states >
