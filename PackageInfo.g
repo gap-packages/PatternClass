@@ -38,7 +38,7 @@ Persons := [
     IsMaintainer := false,
     FirstNames := "Steve",
     LastName := "Linton",
-    WWWHome := "http://sal.host.cs.st-andrews.ac.uk/",
+    WWWHome := "https://www.st-andrews.ac.uk/computer-science/people/sl4/",
     Email := "sl4@st-andrews.ac.uk",
     PostalAddress := Concatenation(
                "Steve Linton\n",

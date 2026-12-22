@@ -64,8 +64,8 @@ For help, type: ?Automata:
 ----------------------------------------------------------------
 ─────────────────────────────────────────────────────────────────────────────
 Loading  PatternClass 2.4.2 (A permutation pattern class package)
-by Ruth Hoffmann (https://rh347.host.cs.st-andrews.ac.uk/),
-   Steve Linton (http://sal.host.cs.st-andrews.ac.uk/), and
+by Ruth Hoffmann (https://www.st-andrews.ac.uk/computer-science/people/rh347/),
+   Steve Linton (https://www.st-andrews.ac.uk/computer-science/people/sl4/), and
    Michael Albert (http://www.cs.otago.ac.nz/staff/michael.html).
 Homepage: https://gap-packages.github.io/PatternClass/
 ─────────────────────────────────────────────────────────────────────────────
